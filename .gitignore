@@ -2,8 +2,8 @@
 /vendor
 .env
 /public/.htaccess
-/storage
-storage/*.key
+/storage/*.key
+/storage/pail
 node_modules
 .cache/
 
